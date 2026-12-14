@@ -25,14 +25,20 @@ Captain Claw (1997) on today's PCs, built on the CrazyHook mod.
 
 ## How to play
 
-**There are no game files in this download.** You bring one file:
-`CLAW-1.4.5.4-Complete-Pack.zip` from [captainclaw.net](https://captainclaw.net/en/downloads.html).
+**There are no game files in this download.** You bring one file, whichever you have:
+
+- **Your original Claw CD** as a disc image: `.iso`, `.mdf` or `.bin`. A `.7z` or `.zip` with the image in it works too.
+- **`CLAW-1.4.5.4-Complete-Pack.zip`** from [captainclaw.net](https://captainclaw.net/en/downloads.html). Its
+  cutscenes look better and have subtitles.
 
 1. Download the latest `ClawRecomp-…-windows-x86.zip` from [Releases](https://github.com/miasimbilir/captain-claw-re/releases) and unpack it anywhere.
-2. Open `ClawRecomp.exe` and drop the Claw file on it.
+2. Open `ClawRecomp.exe` and drop your file on it.
 3. Press **Set Up and Play**. Next time the same program starts the game straight away.
 
-During setup it also downloads the widescreen and quick save plugins (7 MB) from captainclaw.net.
+What your file doesn't have is downloaded from captainclaw.net during setup: the widescreen and quick save
+plugins (7 MB), and CrazyHook (70 MB) when you use a CD.
+
+You can also add this page's address to [RecompLauncher](https://recomplauncher.com) with **Add a Recomp**.
 
 Your files are only read, never changed. Everything the game writes goes in the `recompdata` folder next to
 the program, so deleting the folder removes the game. Claw itself keeps a few sound and display options in
@@ -41,7 +47,7 @@ the Windows registry, as it did in 1997.
 ## Good to know
 
 - Windows 10 or 11.
-- `CLAW-1.4.5.4.zip` (70 MB) works too, without the cutscenes.
+- Cutscenes from the original CD play without subtitles for now.
 - Using a cheat stops achievements for that level.
 
 ## Thanks

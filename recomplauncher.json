@@ -6,12 +6,17 @@
   "inputs": [
     {
       "id": "game",
-      "label": "Your Claw: CLAW-1.4.5.4-Complete-Pack.zip, or CLAW-1.4.5.4.zip without cutscenes.",
-      "help": "From captainclaw.net, under Downloads. Give it as it is, no need to unpack.",
+      "label": "Your Claw: the original disc image (.iso, .mdf, .bin), or CLAW-1.4.5.4-Complete-Pack.zip.",
+      "help": "A .7z or .zip with the disc image in it works too. The Complete Pack (captainclaw.net) has the best looking cutscenes, with subtitles.",
       "formats": [
         {
           "type": "file",
           "extensions": [
+            "iso",
+            "mdf",
+            "bin",
+            "img",
+            "7z",
             "zip"
           ]
         },
@@ -55,8 +60,8 @@
     "options": [
       {
         "id": "plugins",
-        "label": "Widescreen and quick saves",
-        "note": "Downloads two small plugins (7 MB) from captainclaw.net.",
+        "label": "CrazyHook, widescreen and quick saves",
+        "note": "Downloads what your copy doesn't have from captainclaw.net (7 to 77 MB).",
         "required": true,
         "args": [
           "--fetch-plugins"
