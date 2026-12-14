@@ -1,4 +1,4 @@
-<p align="center"><img src="images/logo.png" width="170" alt="Captain Claw RE"></p>
+![Captain Claw RE](images/banner.png)
 
 # Captain Claw RE
 
