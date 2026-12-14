@@ -7,7 +7,7 @@
     {
       "id": "game",
       "label": "Your Claw: the original disc image (.iso, .mdf, .bin), or CLAW-1.4.5.4-Complete-Pack.zip.",
-      "help": "A .7z or .zip with the disc image in it works too. The Complete Pack (captainclaw.net) has the best looking cutscenes, with subtitles.",
+      "help": "A .7z or .zip with the disc image in it works too. The Complete Pack (captainclaw.net) has the best looking cutscenes.",
       "formats": [
         {
           "type": "file",

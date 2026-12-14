@@ -29,7 +29,7 @@ Captain Claw (1997) on today's PCs, built on the CrazyHook mod.
 
 - **Your original Claw CD** as a disc image: `.iso`, `.mdf` or `.bin`. A `.7z` or `.zip` with the image in it works too.
 - **`CLAW-1.4.5.4-Complete-Pack.zip`** from [captainclaw.net](https://captainclaw.net/en/downloads.html). Its
-  cutscenes look better and have subtitles.
+  cutscenes look better.
 
 1. Download the latest `ClawRecomp-…-windows-x86.zip` from [Releases](https://github.com/miasimbilir/captain-claw-re/releases) and unpack it anywhere.
 2. Open `ClawRecomp.exe` and drop your file on it.
@@ -50,7 +50,6 @@ the Windows registry, as it did in 1997.
 ## Good to know
 
 - Windows 10 or 11.
-- Cutscenes from the original CD play without subtitles for now.
 - Using a cheat stops achievements for that level.
 
 ## Thanks
