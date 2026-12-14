@@ -1,0 +1,95 @@
+{
+  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
+  "format": 1,
+  "name": "Captain Claw RE",
+  "repo": "miasimbilir/captain-claw-re",
+  "inputs": [
+    {
+      "id": "game",
+      "label": "Your Claw: CLAW-1.4.5.4-Complete-Pack.zip, or CLAW-1.4.5.4.zip without cutscenes.",
+      "help": "From captainclaw.net, under Downloads. Give it as it is, no need to unpack.",
+      "formats": [
+        {
+          "type": "file",
+          "extensions": [
+            "zip"
+          ]
+        },
+        {
+          "type": "folder"
+        }
+      ],
+      "dumps": [
+        {
+          "name": "CrazyHook 1.4.5.4",
+          "size": 73704655,
+          "crc32": "3d86aad3"
+        },
+        {
+          "name": "CrazyHook 1.4.5.4 Complete Pack",
+          "size": 377525735,
+          "crc32": "a6fcf890"
+        }
+      ]
+    }
+  ],
+  "start": {
+    "program": [
+      "ClawRecomp.exe"
+    ]
+  },
+  "prepare": {
+    "program": [
+      "ClawRecomp.exe"
+    ],
+    "args": [
+      "--prepare",
+      "--game={input:game}"
+    ],
+    "label": "Claw's files, copied from your copy",
+    "done": [
+      "{data}/game/release.txt",
+      "{data}/game/CLAW.exe"
+    ],
+    "keeps_copy": true,
+    "options": [
+      {
+        "id": "plugins",
+        "label": "Widescreen and quick saves",
+        "note": "Downloads two small plugins (7 MB) from captainclaw.net.",
+        "required": true,
+        "args": [
+          "--fetch-plugins"
+        ]
+      }
+    ]
+  },
+  "system": {
+    "windows": {
+      "version": "10"
+    }
+  },
+  "saves": [
+    "{data}/game/CLAW.USR",
+    "{data}/game/TR_devam.txt",
+    "{data}/game/achievements.txt",
+    "{data}/game/modoptions.txt"
+  ],
+  "folders": {
+    "game": [
+      {
+        "path": "{data}/game"
+      }
+    ],
+    "logs": [
+      {
+        "path": "{data}"
+      }
+    ],
+    "saves": [
+      {
+        "path": "{data}/game"
+      }
+    ]
+  }
+}
