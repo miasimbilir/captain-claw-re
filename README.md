@@ -40,6 +40,9 @@ plugins (7 MB), and CrazyHook (70 MB) when you use a CD.
 
 You can also add this page's address to [RecompLauncher](https://recomplauncher.com) with **Add a Recomp**.
 
+The translated screens and achievement icons are made from your copy during setup, so the game's pictures aren't in the
+download.
+
 Your files are only read, never changed. Everything the game writes goes in the `recompdata` folder next to
 the program, so deleting the folder removes the game. Claw itself keeps a few sound and display options in
 the Windows registry, as it did in 1997.
