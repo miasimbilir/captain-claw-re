@@ -11,4 +11,4 @@ What it does:
 
 It does not change system settings, does not need administrator rights, and sends nothing anywhere. The only network requests are the downloads from captainclaw.net above.
 
-Comments in the code are in Turkish. This folder starts with version 0.1.3 plus file version information; release builds before that were made from the same code without it.
+Comments in the code are in Turkish. Version 0.1.4 is the first release built with file version information (Surum.cs); earlier releases were built from the same code without it.
