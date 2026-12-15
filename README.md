@@ -62,4 +62,6 @@ the Windows registry, as it did in 1997.
 Claw was made by Monolith Productions. This is a free fan project and isn't connected with or endorsed by
 the game's owners.
 
+The code in this repository is under the [MIT License](LICENSE). The game and everything taken from it are not.
+
 Made by MiAsimBilir.
