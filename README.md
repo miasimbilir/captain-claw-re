@@ -51,6 +51,7 @@ the Windows registry, as it did in 1997.
 
 - Windows 10 or 11.
 - Using a cheat stops achievements for that level.
+- Some antivirus programs flag `ClawRecomp.exe` because it is new and unsigned. Its full source is in [src/installer](src/installer), and you can build it yourself.
 
 ## Thanks
 
